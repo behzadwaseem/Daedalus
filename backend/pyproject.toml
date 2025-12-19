@@ -8,10 +8,15 @@ authors = [
 readme = "README.md"
 requires-python = ">=3.9"
 dependencies = [
-    "fastapi (>=0.124.4,<0.125.0)",
-    "uvicorn (>=0.38.0,<0.39.0)"
+    "fastapi>=0.124.4,<0.125.0",
+    "uvicorn>=0.38.0,<0.39.0",
+    "sqlalchemy (>=2.0.45,<3.0.0)"
 ]
 
+[tool.poetry]
+packages = [
+    { include = "app" }
+]
 
 [build-system]
 requires = ["poetry-core>=2.0.0,<3.0.0"]
