@@ -19,9 +19,3 @@ from app.schemas.figure import FigureEvidence
 class EvidenceRef(BaseModel):
     type: str           # "section" | "table" | "figure"
     id: UUID
-
-
-class AnswerResponse(BaseModel):
-    answer: Optional[str]
-    refused: bool
-    evidence: List[EvidenceRef]

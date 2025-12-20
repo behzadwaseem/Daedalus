@@ -4,6 +4,9 @@ from typing import Any, Dict
 
 
 class TableEvidence(BaseModel):
+    """
+    Table metdata for tables in the paper.
+    """
     id: UUID
     caption: str
     data: Dict[str, Any]
