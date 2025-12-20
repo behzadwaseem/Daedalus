@@ -1,2 +1,2 @@
 def answer_question():
-    return "dummy answer to quesiton"
+    raise NotImplementedError("answer_question not implemented yet.")
