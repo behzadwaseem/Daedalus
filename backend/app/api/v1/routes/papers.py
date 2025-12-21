@@ -3,7 +3,7 @@ from sqlalchemy.orm import Session
 
 from app.api.v1.deps import get_db
 from app.schemas.paper import PaperResponse
-from app.services.ingestion.parser import ingest_paper
+from Daedalus.backend.app.services.ingestion.parsing import ingest_paper
 
 router = APIRouter()
 
