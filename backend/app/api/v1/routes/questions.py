@@ -9,12 +9,13 @@ from app.services.llm.answer import answer_question
 router = APIRouter()
 
 @router.post("/", response_model=AnswerResponse)
-async def ask_question(
-    request: QuestionRequest,
+def ask_question(
+    payload: QuestionRequest,
     db: Session = Depends(get_db),
 ):
-    return await answer_question(
-        paper_id=request.paper_id,
-        question=request.question,
+    return answer_question(
+        chat_id=payload.chat_id,
+        paper_id=payload.paper_id,
+        question=payload.question,
         db=db,
     )

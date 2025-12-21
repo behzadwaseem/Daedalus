@@ -6,7 +6,7 @@ authors = [
     {name = "behzadwaseem",email = "behzadwaseem05@gmail.com"}
 ]
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 dependencies = [
     "fastapi>=0.124.4,<0.125.0",
     "uvicorn>=0.38.0,<0.39.0",
@@ -14,7 +14,8 @@ dependencies = [
     "psycopg2-binary (>=2.9.11,<3.0.0)",
     "pgvector (>=0.4.2,<0.5.0)",
     "python-dotenv (>=1.2.1,<2.0.0)",
-    "pdfplumber (>=0.11.8,<0.12.0)"
+    "pdfplumber (>=0.11.8,<0.12.0)",
+    "python-multipart (>=0.0.21,<0.0.22)"
 ]
 
 [tool.poetry]
