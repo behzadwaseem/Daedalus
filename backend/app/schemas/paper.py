@@ -9,6 +9,7 @@ class PaperResponse(BaseModel):
     by the user.
     """
     id: UUID
+    chat_id: UUID
     title: str
     filename: str
     status: str
